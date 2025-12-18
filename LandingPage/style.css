@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #222;
+    color: white;
+    padding: 25px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #007bff;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero button {
+    padding: 10px 25px;
+    border: none;
+    background-color: white;
+    color: #007bff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Features Section */
+.features {
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.feature-box {
+    background-color: #eaeaea;
+    padding: 20px;
+    margin: 15px auto;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* About Section */
+.about {
+    padding: 40px 20px;
+    background-color: #ddd;
+}
+
+/* Contact Section */
+.contact {
+    padding: 40px 20px;
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+}
